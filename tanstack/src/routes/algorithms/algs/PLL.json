@@ -63,7 +63,7 @@
         "Gc perm": {
             "subset": "G perm",
             "algs": {
-                "R2 F2 R U2 R U2 R' F R U R' U' R' F R2": {
+                "y2 R2 F2 R U2 R U2 R' F R U R' U' R' F R2": {
                 },
                 "R2 U' R U' R U R' U R2 D' U R U' R' D": {}
             }
